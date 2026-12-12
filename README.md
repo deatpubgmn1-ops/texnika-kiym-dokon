@@ -1,11 +1,29 @@
-<div align="center">
+# SARBON — Zamonaviy Turmush Do'koni
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+100 ta noyob mahsulot, haqiqiy studiya fotosuratlari va to'liq o'zbek tilidagi (lotin yozuvi) ko'p sahifali onlayn do'kon.
 
-  <h1>Built with AI Studio</h2>
+## Xususiyatlar
+- **100 ta mahsulot** 5 asosiy bo'limda (Elektronika va Audio, Kiyim-kechak va Poyabzal, Uy va Interyer, Soatlar va Aksessuarlar, Go'zallik va Sport).
+- **Ko'p sahifali tuzilma**: Bosh sahifa, Katalog (jonli qidiruv, bo'lim/brend/narx filtrlari, saralash va sahifalash), Mahsulot sahifasi, To'plamlar, Sevimlilar, Savatcha, Buyurtmani rasmiylashtirish, Buyurtmalar tarixi, Biz haqimizda, Aloqa va Loyiha eksporti.
+- **Saqlash**: Savatcha, sevimlilar, sharhlar va buyurtmalar tarixi `localStorage` orqali saqlanadi.
+- **Hech qanday maxfiy kalitlarsiz** mustaqil React + TypeScript + Vite SPA.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Mahalliy ishga tushirish
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+npm run dev
+```
 
-</div>
+Ishlab chiqarish (production) yig'masi:
+
+```bash
+npm run build
+```
+
+## Netlifyga joylash (Deploy)
+
+Loyiha Netlify uchun to'liq tayyorlangan (`netlify.toml` va `public/_redirects` kiritilgan):
+- **Build command**: `npm run build`
+- **Publish directory**: `dist`
+- **Node version**: `20`
